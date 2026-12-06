@@ -5,10 +5,7 @@ import org.springframework.stereotype.Repository;
 
 import com.devgu.api.entity.ClienteEntity;
 
-@Repository 
-public interface ClienteRepository extends JpaRepository <ClienteEntity, Long> {
-    
-    
+@Repository
+public interface ClienteRepository extends JpaRepository<ClienteEntity, Long> {
+
 }
-
-
